@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قارئ البطاقة البيومترية</string>
+    <string name="title_mrz_input">1. بيانات فتح الشريحة (من ظهر البطاقة)</string>
+    <string name="hint_doc_number">رقم البطاقة / الوثيقة</string>
+    <string name="hint_dob">تاريخ الميلاد (YYMMDD مثال: 950821)</string>
+    <string name="hint_expiry">تاريخ الانتهاء (YYMMDD مثال: 300820)</string>
+    <string name="status_enter_data">أدخل البيانات أعلاه ثم قرّب البطاقة من مستشعر NFC خلف الهاتف</string>
+    <string name="status_ready">جاهز! قرّب البطاقة البيومترية من ظهر الهاتف الآن…</string>
+    <string name="status_reading">جاري قراءة الشريحة… لا تحرك البطاقة</string>
+    <string name="status_success">تمت قراءة البطاقة بنجاح</string>
+    <string name="status_nfc_unavailable">هذا الهاتف لا يدعم تقنية NFC</string>
+    <string name="status_nfc_disabled">تقنية NFC معطلة. يرجى تفعيلها من الإعدادات</string>
+    <string name="btn_enable_nfc">تفعيل NFC</string>
+    <string name="err_incomplete_mrz">يرجى ملء رقم البطاقة وتاريخ الميلاد والانتهاء (6 أرقام لكل تاريخ) أولاً</string>
+</resources>
